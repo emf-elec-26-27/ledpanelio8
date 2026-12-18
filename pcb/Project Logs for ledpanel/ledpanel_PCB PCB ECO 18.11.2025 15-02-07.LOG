@@ -1,0 +1,56 @@
+Removed Pin From Net: NetName=NetQ17_3 Pin=R54-1
+Removed Pin From Net: NetName=E1 Pin=X5-3
+Removed Pin From Net: NetName=E2 Pin=X9-3
+Removed Pin From Net: NetName=E3 Pin=X10-3
+Removed Pin From Net: NetName=E4 Pin=X13-3
+Added Component: Designator=R61(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-38"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100K"; VariantName = "[No Variations]"
+Added Component: Designator=R62(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-38"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100K"; VariantName = "[No Variations]"
+Added Component: Designator=R63(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-38"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100K"; VariantName = "[No Variations]"
+Added Component: Designator=R64(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-38"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100K"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=E1 Pin=R61-2
+Added Pin To Net: NetName=E2 Pin=R62-2
+Added Pin To Net: NetName=E3 Pin=R63-2
+Added Pin To Net: NetName=E4 Pin=R64-2
+Added Pin To Net: NetName=NetR61_1 Pin=R61-1
+Added Pin To Net: NetName=NetR61_1 Pin=X5-3
+Added Net: Name=NetR61_1
+Added Pin To Net: NetName=NetR62_1 Pin=R62-1
+Added Pin To Net: NetName=NetR62_1 Pin=X9-3
+Added Net: Name=NetR62_1
+Added Pin To Net: NetName=NetR63_1 Pin=R63-1
+Added Pin To Net: NetName=NetR63_1 Pin=X10-3
+Added Net: Name=NetR63_1
+Added Pin To Net: NetName=NetR64_1 Pin=R64-1
+Added Pin To Net: NetName=NetR64_1 Pin=X13-3
+Added Net: Name=NetR64_1
+Added Pin To Net: NetName=NetX26_2 Pin=X26-2
+Added Pin To Net: NetName=NetX26_2 Pin=X26-3
+Added Net: Name=NetX26_2
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R61 470R
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R62 470R
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R63 470R
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R64 470R

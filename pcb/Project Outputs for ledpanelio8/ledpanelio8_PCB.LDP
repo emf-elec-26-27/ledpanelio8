@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: C:\Githup\ledpanelio8\pcb\ledpanelio8_PCB.PcbDoc
+LayersSetName=Top_Bot_Plated_Thru_Holes|DrillFile=ledpanelio8_pcb-plated.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_NonPlated_Thru_Holes|DrillFile=ledpanelio8_pcb-nonplated.txt|DrillLayers=gtl,gbl

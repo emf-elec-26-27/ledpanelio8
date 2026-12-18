@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=+3.3V Pin=C3-1
+Removed Pin From Net: NetName=GND AUTO Pin=C3-2
+Added Component: Designator=C3(CSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "CX7R-15"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number 1"; Value = "C0805C104K5RAC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "CX7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volt"; Value = "50V"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+3.3V Pin=C3-1
+Added Pin To Net: NetName=GND AUTO Pin=C3-2
+Added Member To Class: ClassName=ledpanel_SCH Member=Component Q1 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component Q3 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component Q5 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component Q7 =Value

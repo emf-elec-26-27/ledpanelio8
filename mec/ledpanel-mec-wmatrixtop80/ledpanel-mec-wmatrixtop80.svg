@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="81.6mm"
+   height="185.60000000000002mm"
+   viewBox="0 0 81.6 185.60000000000002"
+   version="1.1"
+   id="svg4"
+   sodipodi:docname="wmatrix-mec-top-80.svg"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.8134728"
+     inkscape:cx="21.512705"
+     inkscape:cy="416.11717"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="Shape2DView" />
+  <g
+     id="Shape2DView"
+     transform="translate(0.800000,184.800000) scale(1,-1)">
+    <path
+       id="Shape2DView_nwe0000"
+       d="M 80.0 184.0 L 80.0 0.0 "
+       stroke="#191919"
+       stroke-width="0.35 px"
+       style="stroke-width:0.35;stroke-miterlimit:4;stroke-dasharray:none;stroke-linecap:square;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#00ff00;stroke-opacity:1" />
+    <path
+       id="Shape2DView_nwe0001"
+       d="M 80.0 0.0 L 0.0 0.0 "
+       stroke="#191919"
+       stroke-width="0.35 px"
+       style="stroke-width:0.35;stroke-miterlimit:4;stroke-dasharray:none;stroke-linecap:square;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#00ff00;stroke-opacity:1" />
+    <path
+       id="Shape2DView_nwe0002"
+       d="M 0.0 0.0 L 0.0 184.0 "
+       stroke="#191919"
+       stroke-width="0.35 px"
+       style="stroke-width:0.35;stroke-miterlimit:4;stroke-dasharray:none;stroke-linecap:square;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#00ff00;stroke-opacity:1" />
+    <path
+       id="Shape2DView_nwe0003"
+       d="M 0.0 184.0 L 80.0 184.0 "
+       stroke="#191919"
+       stroke-width="0.35 px"
+       style="stroke-width:0.35;stroke-miterlimit:4;stroke-dasharray:none;stroke-linecap:square;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#00ff00;stroke-opacity:1" />
+    <circle
+       cx="20.0"
+       cy="5.999999999999986"
+       r="1.6"
+       stroke="#191919"
+       stroke-width="0.35 px"
+       style="stroke-width:0.35;stroke-miterlimit:4;stroke-dasharray:none;stroke-linecap:square;fill:none;stroke:#ff0000;stroke-opacity:1"
+       id="circle1" />
+    <circle
+       cx="60.0"
+       cy="5.999999999999986"
+       r="1.6"
+       stroke="#191919"
+       stroke-width="0.35 px"
+       style="stroke-width:0.35;stroke-miterlimit:4;stroke-dasharray:none;stroke-linecap:square;fill:none;fill-opacity:1;stroke:#ff0000;stroke-opacity:1"
+       id="circle2" />
+    <circle
+       cx="20.0"
+       cy="178.0"
+       r="1.6"
+       stroke="#191919"
+       stroke-width="0.35 px"
+       style="stroke-width:0.35;stroke-miterlimit:4;stroke-dasharray:none;stroke-linecap:square;fill:none;fill-opacity:1;stroke:#ff0000;stroke-opacity:1"
+       id="circle3" />
+    <circle
+       cx="60.0"
+       cy="178.0"
+       r="1.6"
+       stroke="#191919"
+       stroke-width="0.35 px"
+       style="stroke-width:0.35;stroke-miterlimit:4;stroke-dasharray:none;stroke-linecap:square;fill:none;fill-opacity:1;stroke:#ff0000;stroke-opacity:1"
+       id="circle4" />
+    <title
+       id="title4">b'Shape2DView'</title>
+  </g>
+</svg>

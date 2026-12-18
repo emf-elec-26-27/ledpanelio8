@@ -1,0 +1,10 @@
+Removed Member From Class: ClassName=ledpanel_SCH Member=X20
+Change Component Comment : Designator=X21 Old Comment=282834-8 New Comment=TB010-508-08BE
+Change component parameters: Designator = "X21" ("X21"); Footprint = "8POLES"; UniqueID = "\ZCPFGOPI" ("\ZCPFGOPI")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/282834-8/TE+Connectivity+AMP+Connectors/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "282834-8"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/282834-8/TE+Connectivity+AMP+Connectors/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Member To Class: ClassName=ledpanel_auto_SCH Member=Component X20 =Value

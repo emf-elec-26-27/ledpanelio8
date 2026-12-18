@@ -1,0 +1,61 @@
+Removed Pin From Net: NetName=NetQ1_4 Pin=R1-1
+Removed Pin From Net: NetName=NetQ3_4 Pin=R3-1
+Removed Pin From Net: NetName=NetQ5_4 Pin=R5-1
+Removed Pin From Net: NetName=NetQ7_4 Pin=R7-1
+Removed Pin From Net: NetName=GND Pin=R33-2
+Removed Pin From Net: NetName=NetQ1_4 Pin=X1-1
+Removed Pin From Net: NetName=NetQ1_2 Pin=X2-2
+Removed Pin From Net: NetName=NetQ1_2 Pin=X3-2
+Removed Pin From Net: NetName=NetQ3_4 Pin=X6-1
+Removed Pin From Net: NetName=NetQ3_2 Pin=X7-2
+Removed Pin From Net: NetName=NetQ3_2 Pin=X8-2
+Removed Pin From Net: NetName=NetQ5_4 Pin=X11-1
+Removed Pin From Net: NetName=NetQ5_2 Pin=X12-2
+Removed Pin From Net: NetName=NetQ5_2 Pin=X14-2
+Removed Pin From Net: NetName=NetQ7_4 Pin=X17-1
+Removed Pin From Net: NetName=NetQ7_2 Pin=X18-2
+Removed Pin From Net: NetName=NetQ7_2 Pin=X19-2
+Added Component: Designator=R46(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-17"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K8"; VariantName = "[No Variations]"
+Added Component: Designator=R47(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-17"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K8"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetQ1_2 Pin=R1-1
+Added Pin To Net: NetName=NetQ3_2 Pin=R3-1
+Added Pin To Net: NetName=NetQ5_2 Pin=R5-1
+Added Pin To Net: NetName=NetQ7_2 Pin=R7-1
+Added Pin To Net: NetName=SCL Pin=R46-2
+Added Pin To Net: NetName=SDA Pin=R47-2
+Added Pin To Net: NetName=NetQ1_2 Pin=X1-1
+Added Pin To Net: NetName=NetQ1_4 Pin=X2-2
+Added Pin To Net: NetName=NetQ1_4 Pin=X3-2
+Added Pin To Net: NetName=NetQ3_2 Pin=X6-1
+Added Pin To Net: NetName=NetQ3_4 Pin=X7-2
+Added Pin To Net: NetName=NetQ3_4 Pin=X8-2
+Added Pin To Net: NetName=NetQ5_2 Pin=X11-1
+Added Pin To Net: NetName=NetQ5_4 Pin=X12-2
+Added Pin To Net: NetName=NetQ5_4 Pin=X14-2
+Added Pin To Net: NetName=NetQ7_2 Pin=X17-1
+Added Pin To Net: NetName=NetQ7_4 Pin=X18-2
+Added Pin To Net: NetName=NetQ7_4 Pin=X19-2
+Added Pin To Net: NetName=VCC Pin=R33-2
+Added Pin To Net: NetName=VCC Pin=R46-1
+Added Pin To Net: NetName=VCC Pin=R47-1
+Added Net: Name=VCC
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R46 1K8
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R47 1K8
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2
+Added Rule: Name=Schematic Supply Nets_3
+Added Rule: Name=Schematic Supply Nets_4
+Added Rule: Name=Schematic Supply Nets_5

@@ -1,0 +1,20 @@
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: ledpanelio8_PCB.PcbDoc   15.12.2026  09:38:28
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII Plated RoundHoles File : ledpanelio8_PCB-Plated.TXT
+ASCII Non-Plated RoundHoles File : ledpanelio8_PCB-NonPlated.TXT
+EIA File   : ledpanelio8_PCB.DRL
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel             Hole Length           Drill Type  Via Type
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+T1      0.711mm (28mil)                                           Round             30        PTH        289.12mm (11.38inch)    -                       Regular
+T2      0.73mm (29mil)                                            Round             3         PTH        5.08mm (0.20inch)       -                       Regular
+T3      0.9mm (35mil)                                             Round             76        PTH        218.25mm (8.59inch)     -                       Regular
+T4      1.6mm (63mil)                                             Round             12        PTH        167.71mm (6.60inch)     -                       Regular
+T5      3.2mm (126mil)                                            Round             4         NPTH       262.07mm (10.32inch)    -                       Regular
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              125
+
+Total Processing Time (hh:mm:ss) : 00:00:00

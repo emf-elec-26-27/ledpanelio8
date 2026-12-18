@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="163.30200000000085mm"
+   height="107.30199999999996mm"
+   viewBox="0 0 163.30200000000085 107.30199999999996"
+   version="1.1"
+   id="svg8"
+   sodipodi:docname="wmatrix-mec-top-16x8-b-0101.svg"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs8" />
+  <sodipodi:namedview
+     id="namedview8"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.989886"
+     inkscape:cx="308.81166"
+     inkscape:cy="202.77544"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg8" />
+  <g
+     id="g8"
+     style="fill:none;stroke:#0000ff;stroke-opacity:1;stroke-width:0.1;stroke-dasharray:none">
+    <path
+       id="Shape2DView_nwe0000"
+       d="m 161.701,1.601 v 104.1"
+       stroke="#191919"
+       stroke-width="0.35 px"
+       style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke:#0000ff;stroke-opacity:1" />
+    <path
+       id="Shape2DView_nwe0001"
+       d="M 161.701,105.701 H 1.601"
+       stroke="#191919"
+       stroke-width="0.35 px"
+       style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke:#0000ff;stroke-opacity:1" />
+    <path
+       id="Shape2DView_nwe0002"
+       d="M 1.601,105.701 V 1.601"
+       stroke="#191919"
+       stroke-width="0.35 px"
+       style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke:#0000ff;stroke-opacity:1" />
+    <path
+       id="Shape2DView_nwe0003"
+       d="m 1.601,1.601 h 160.1"
+       stroke="#191919"
+       stroke-width="0.35 px"
+       style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke:#0000ff;stroke-opacity:1" />
+  </g>
+  <circle
+     cx="141.651"
+     cy="-99.651001"
+     r="1.5"
+     stroke="#191919"
+     stroke-width="0.35 px"
+     style="fill:none;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke:#ff0000;stroke-opacity:1"
+     id="circle1"
+     transform="scale(1,-1)" />
+  <circle
+     cx="101.651"
+     cy="-99.651001"
+     r="1.5"
+     stroke="#191919"
+     stroke-width="0.35 px"
+     style="fill:none;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke:#ff0000;stroke-opacity:1"
+     id="circle2"
+     transform="scale(1,-1)" />
+  <circle
+     cx="61.651001"
+     cy="-99.651001"
+     r="1.5"
+     stroke="#191919"
+     stroke-width="0.35 px"
+     style="fill:none;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke:#ff0000;stroke-opacity:1"
+     id="circle3"
+     transform="scale(1,-1)" />
+  <circle
+     cx="21.650999"
+     cy="-99.651001"
+     r="1.5"
+     stroke="#191919"
+     stroke-width="0.35 px"
+     style="fill:none;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke:#ff0000;stroke-opacity:1"
+     id="circle4"
+     transform="scale(1,-1)" />
+  <circle
+     cx="21.650999"
+     cy="-7.6509972"
+     r="1.5"
+     stroke="#191919"
+     stroke-width="0.35 px"
+     style="fill:none;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke:#ff0000;stroke-opacity:1"
+     id="circle5"
+     transform="scale(1,-1)" />
+  <circle
+     cx="61.651001"
+     cy="-7.6509972"
+     r="1.5"
+     stroke="#191919"
+     stroke-width="0.35 px"
+     style="fill:none;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke:#ff0000;stroke-opacity:1"
+     id="circle6"
+     transform="scale(1,-1)" />
+  <circle
+     cx="101.651"
+     cy="-7.6509972"
+     r="1.5"
+     stroke="#191919"
+     stroke-width="0.35 px"
+     style="fill:none;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke:#ff0000;stroke-opacity:1"
+     id="circle7"
+     transform="scale(1,-1)" />
+  <circle
+     cx="141.651"
+     cy="-7.6509972"
+     r="1.5"
+     stroke="#191919"
+     stroke-width="0.35 px"
+     style="fill:none;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke:#ff0000;stroke-opacity:1"
+     id="circle8"
+     transform="scale(1,-1)" />
+</svg>

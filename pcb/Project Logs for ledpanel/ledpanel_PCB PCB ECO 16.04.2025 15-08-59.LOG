@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=+12Va Pin=X22-3
+Removed Pin From Net: NetName=+12Vb Pin=X23-3
+Removed Pin From Net: NetName=+12Vc Pin=X24-3
+Removed Pin From Net: NetName=+12Vd Pin=X25-3
+Change Net Name : Old Net Name=+12Va New Net Name=NetQ1_4
+Change Net Name : Old Net Name=+12Vb New Net Name=NetQ3_4
+Change Net Name : Old Net Name=+12Vc New Net Name=NetQ5_4
+Change Net Name : Old Net Name=+12Vd New Net Name=NetQ7_4

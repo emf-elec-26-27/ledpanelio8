@@ -1,0 +1,104 @@
+Removed Pin From Net: NetName=SDA Pin=U1-J3_3
+Removed Pin From Net: NetName=SCL Pin=U1-J3_6
+Removed Pin From Net: NetName=DRV Pin=U2-6
+Removed Pin From Net: NetName=NetU1_J2_3 Pin=U2-8
+Change Component Comment : Designator=X22 Old Comment=1x3 (M) New Comment=825433-3
+Change Component Comment : Designator=X23 Old Comment=1x3 (M) New Comment=825433-3
+Change Component Comment : Designator=X24 Old Comment=1x3 (M) New Comment=825433-3
+Change Component Comment : Designator=X25 Old Comment=1x3 (M) New Comment=825433-3
+Change Component Comment : Designator=X27 Old Comment=1x3 (M) New Comment=825433-3
+Change Component Comment : Designator=R50 Old Comment=220 New Comment=220E
+Change Component Comment : Designator=R51 Old Comment=470R New Comment=100K
+Change Component Comment : Designator=R52 Old Comment=470R New Comment=100K
+Change Component Comment : Designator=R53 Old Comment=470R New Comment=100K
+Change Component Comment : Designator=R54 Old Comment=470R New Comment=100K
+Change Component Comment : Designator=R55 Old Comment=470R New Comment=100K
+Change Component Comment : Designator=R56 Old Comment=470R New Comment=100K
+Change Component Comment : Designator=R57 Old Comment=470R New Comment=100K
+Change Component Comment : Designator=R58 Old Comment=470R New Comment=100K
+Change Component Comment : Designator=R59 Old Comment=470R New Comment=100K
+Change Component Comment : Designator=R60 Old Comment=470R New Comment=100K
+Change Component Comment : Designator=R61 Old Comment=470R New Comment=100K
+Change Component Comment : Designator=R62 Old Comment=470R New Comment=100K
+Change Component Comment : Designator=R63 Old Comment=470R New Comment=100K
+Change Component Comment : Designator=R64 Old Comment=470R New Comment=100K
+Change Component Description : Designator=R51 Old Description=R SMD 470R  1% 1/10W  CHIP 0805 New Description=R SMD 100K  1% 1/10W  CHIP 0805
+Change Component Description : Designator=R52 Old Description=R SMD 470R  1% 1/10W  CHIP 0805 New Description=R SMD 100K  1% 1/10W  CHIP 0805
+Change Component Description : Designator=R53 Old Description=R SMD 470R  1% 1/10W  CHIP 0805 New Description=R SMD 100K  1% 1/10W  CHIP 0805
+Change Component Description : Designator=R54 Old Description=R SMD 470R  1% 1/10W  CHIP 0805 New Description=R SMD 100K  1% 1/10W  CHIP 0805
+Change Component Description : Designator=R55 Old Description=R SMD 470R  1% 1/10W  CHIP 0805 New Description=R SMD 100K  1% 1/10W  CHIP 0805
+Change Component Description : Designator=R56 Old Description=R SMD 470R  1% 1/10W  CHIP 0805 New Description=R SMD 100K  1% 1/10W  CHIP 0805
+Change Component Description : Designator=R57 Old Description=R SMD 470R  1% 1/10W  CHIP 0805 New Description=R SMD 100K  1% 1/10W  CHIP 0805
+Change Component Description : Designator=R58 Old Description=R SMD 470R  1% 1/10W  CHIP 0805 New Description=R SMD 100K  1% 1/10W  CHIP 0805
+Change Component Description : Designator=R59 Old Description=R SMD 470R  1% 1/10W  CHIP 0805 New Description=R SMD 100K  1% 1/10W  CHIP 0805
+Change Component Description : Designator=R60 Old Description=R SMD 470R  1% 1/10W  CHIP 0805 New Description=R SMD 100K  1% 1/10W  CHIP 0805
+Change Component Description : Designator=R61 Old Description=R SMD 470R  1% 1/10W  CHIP 0805 New Description=R SMD 100K  1% 1/10W  CHIP 0805
+Change Component Description : Designator=R62 Old Description=R SMD 470R  1% 1/10W  CHIP 0805 New Description=R SMD 100K  1% 1/10W  CHIP 0805
+Change Component Description : Designator=R63 Old Description=R SMD 470R  1% 1/10W  CHIP 0805 New Description=R SMD 100K  1% 1/10W  CHIP 0805
+Change Component Description : Designator=R64 Old Description=R SMD 470R  1% 1/10W  CHIP 0805 New Description=R SMD 100K  1% 1/10W  CHIP 0805
+Change component parameters: Designator = "X22" ("X22"); Footprint = "CONN1X3M"; UniqueID = "\JGWGRRDQ" ("\JGWGRRDQ")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "CONN_AMP-03"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Famille"; Value = "AMP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "I max (A)"; Value = "1A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer 1"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number 1"; Value = "825433-3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Montage"; Value = "Vertical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Nb pins"; Value = "3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pas (mm)"; Value = "2.54"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Topologie"; Value = "1x3 (M)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "Std\AMP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "825433-3"; VariantName = "[No Variations]"
+Change component parameters: Designator = "X23" ("X23"); Footprint = "CONN1X3M"; UniqueID = "\TFTIZLKA" ("\TFTIZLKA")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "CONN_AMP-03"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Famille"; Value = "AMP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "I max (A)"; Value = "1A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer 1"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number 1"; Value = "825433-3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Montage"; Value = "Vertical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Nb pins"; Value = "3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pas (mm)"; Value = "2.54"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Topologie"; Value = "1x3 (M)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "Std\AMP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "825433-3"; VariantName = "[No Variations]"
+Change component parameters: Designator = "X24" ("X24"); Footprint = "CONN1X3M"; UniqueID = "\NPMMGCXI" ("\NPMMGCXI")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "CONN_AMP-03"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Famille"; Value = "AMP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "I max (A)"; Value = "1A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer 1"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number 1"; Value = "825433-3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Montage"; Value = "Vertical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Nb pins"; Value = "3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pas (mm)"; Value = "2.54"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Topologie"; Value = "1x3 (M)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "Std\AMP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "825433-3"; VariantName = "[No Variations]"
+Change component parameters: Designator = "X25" ("X25"); Footprint = "CONN1X3M"; UniqueID = "\EPSAVEHT" ("\EPSAVEHT")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "CONN_AMP-03"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Famille"; Value = "AMP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "I max (A)"; Value = "1A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer 1"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number 1"; Value = "825433-3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Montage"; Value = "Vertical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Nb pins"; Value = "3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pas (mm)"; Value = "2.54"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Topologie"; Value = "1x3 (M)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "Std\AMP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "825433-3"; VariantName = "[No Variations]"
+Change component parameters: Designator = "X27" ("X27"); Footprint = "CONN1X3M"; UniqueID = "\RPIQEYIB" ("\RPIQEYIB")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "CONN_AMP-03"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Famille"; Value = "AMP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "I max (A)"; Value = "1A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer 1"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number 1"; Value = "825433-3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Montage"; Value = "Vertical"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Nb pins"; Value = "3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pas (mm)"; Value = "2.54"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Topologie"; Value = "1x3 (M)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "Std\AMP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "825433-3"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=SCL Pin=U1-J3_3
+Added Pin To Net: NetName=SDA Pin=U1-J3_6
+Added Pin To Net: NetName=NetU1_J2_3 Pin=U2-6
+Added Pin To Net: NetName=DRV Pin=U2-8
+Added Rule: Name=Schematic Polygon Connect Style_22
+Added Rule: Name=Schematic Polygon Connect Style_23

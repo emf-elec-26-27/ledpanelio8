@@ -1,0 +1,12 @@
+Added Component: Designator=X21(4POLES)
+Added Pin To Net: NetName=+3.3V Pin=X21-1
+Added Pin To Net: NetName=SCK Pin=U1-J2_12
+Added Pin To Net: NetName=SCK Pin=X21-2
+Added Net: Name=SCK
+Added Pin To Net: NetName=SD Pin=U1-J2_7
+Added Pin To Net: NetName=SD Pin=X21-3
+Added Net: Name=SD
+Added Pin To Net: NetName=WS Pin=U1-J3_16
+Added Pin To Net: NetName=WS Pin=X21-4
+Added Net: Name=WS
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X21 =Value

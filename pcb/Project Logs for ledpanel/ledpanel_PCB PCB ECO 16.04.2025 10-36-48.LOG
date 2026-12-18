@@ -1,0 +1,43 @@
+Removed Pin From Net: NetName=NetD1_1 Pin=X16-1
+Removed Pin From Net: NetName=GND Pin=X16-2
+Removed Pin From Net: NetName=NetQ7_4 Pin=X17-1
+Removed Pin From Net: NetName=GND Pin=X18-1
+Removed Pin From Net: NetName=NetQ7_2 Pin=X18-2
+Removed Pin From Net: NetName=GND AUTO Pin=X20-1
+Removed Pin From Net: NetName=NetR17_2 Pin=X20-2
+Removed Pin From Net: NetName=NetU4_9 Pin=X21-1
+Removed Pin From Net: NetName=NetU4_11 Pin=X21-2
+Removed Pin From Net: NetName=NetU4_13 Pin=X21-3
+Removed Pin From Net: NetName=NetU4_15 Pin=X21-4
+Removed Pin From Net: NetName=NetU5_9 Pin=X21-5
+Removed Pin From Net: NetName=NetU5_11 Pin=X21-6
+Removed Pin From Net: NetName=NetU5_13 Pin=X21-7
+Removed Pin From Net: NetName=NetU5_15 Pin=X21-8
+Removed Member From Class: ClassName=ledpanel_auto_SCH Member=X20
+Change Component Footprint: Designator=X21 Old Footprint=8POLES New Footprint=2POLES
+Change Component Comment : Designator=X21 Old Comment=282834-8 New Comment==Value
+Change component parameters: Designator = "X21" ("X21"); Footprint = "8POLES"; UniqueID = "\FULTJJVA" ("\FULTJJVA")
+Added Component: Designator=X22(8POLES)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/282834-8/TE+Connectivity+AMP+Connectors/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "282834-8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/282834-8/TE+Connectivity+AMP+Connectors/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetD1_1 Pin=X17-1
+Added Pin To Net: NetName=NetQ7_4 Pin=X18-1
+Added Pin To Net: NetName=GND Pin=X18-2
+Added Pin To Net: NetName=GND Pin=X20-1
+Added Pin To Net: NetName=NetQ7_2 Pin=X20-2
+Added Pin To Net: NetName=GND AUTO Pin=X21-1
+Added Pin To Net: NetName=NetR17_2 Pin=X21-2
+Added Pin To Net: NetName=NetU4_9 Pin=X22-1
+Added Pin To Net: NetName=NetU4_11 Pin=X22-2
+Added Pin To Net: NetName=NetU4_13 Pin=X22-3
+Added Pin To Net: NetName=NetU4_15 Pin=X22-4
+Added Pin To Net: NetName=NetU5_9 Pin=X22-5
+Added Pin To Net: NetName=NetU5_11 Pin=X22-6
+Added Pin To Net: NetName=NetU5_13 Pin=X22-7
+Added Pin To Net: NetName=NetU5_15 Pin=X22-8
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X20 =Value
+Added Member To Class: ClassName=ledpanel_auto_SCH Member=Component X22 TB010-508-08BE

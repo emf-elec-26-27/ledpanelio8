@@ -1,0 +1,24 @@
+Removed Pin From Net: NetName=+12 Pin=X28-2
+Change Component Comment : Designator=R48 Old Comment=1K New Comment=100k
+Change Component Comment : Designator=R50 Old Comment=200 New Comment=220
+Change Component Comment : Designator=R49 Old Comment=920 New Comment=1k
+Added Component: Designator=D2(TO-263AB_1)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/VBT4045BP-E3/8W/Vishay+Semiconductor+Diodes+Division/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Vishay Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "VBT4045BP-E3/8W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "TO-263 Vishay Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/VBT4045BP-E3/8W/Vishay+Semiconductor+Diodes+Division/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=X29(2POLES)
+Added Pin To Net: NetName=+3.3V Pin=R46-1
+Added Pin To Net: NetName=+3.3V Pin=R47-1
+Added Pin To Net: NetName=GND Pin=X29-2
+Added Pin To Net: NetName=NetD2_1 Pin=D2-1
+Added Pin To Net: NetName=NetD2_1 Pin=D2-2
+Added Pin To Net: NetName=NetD2_1 Pin=X29-1
+Added Net: Name=NetD2_1
+Added Pin To Net: NetName=NetD2_3 Pin=D2-3
+Added Pin To Net: NetName=NetD2_3 Pin=X28-4
+Added Net: Name=NetD2_3
+Added Member To Class: ClassName=ledpanel_SCH Member=Component D2 VBT4045BP-E3_8W
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X29 TB010-508-02BE

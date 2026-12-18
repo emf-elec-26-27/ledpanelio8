@@ -1,0 +1,84 @@
+Removed Pin From Net: NetName=+5 Pin=SB1-1
+Removed Pin From Net: NetName=+5 Pin=SB2-1
+Removed Pin From Net: NetName=+5 Pin=SB3-1
+Removed Pin From Net: NetName=+5 Pin=SB4-1
+Removed Member From Class: ClassName=ledpanel_SCH Member=SB1
+Removed Member From Class: ClassName=ledpanel_SCH Member=SB2
+Removed Member From Class: ClassName=ledpanel_SCH Member=SB3
+Removed Member From Class: ClassName=ledpanel_SCH Member=SB4
+Added Component: Designator=X22(CONN1X3M)
+Add component (AddParameter): Name = "EMF_PN"; Value = "CONN_AMP-03"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Famille"; Value = "AMP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "I max (A)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer 1"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number 1"; Value = "825433-3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Montage"; Value = "Vertical"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Nb pins"; Value = "3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pas (mm)"; Value = "2.54"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Std\AMP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1x3 (M)"; VariantName = "[No Variations]"
+Added Component: Designator=X23(CONN1X3M)
+Add component (AddParameter): Name = "EMF_PN"; Value = "CONN_AMP-03"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Famille"; Value = "AMP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "I max (A)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer 1"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number 1"; Value = "825433-3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Montage"; Value = "Vertical"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Nb pins"; Value = "3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pas (mm)"; Value = "2.54"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Std\AMP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1x3 (M)"; VariantName = "[No Variations]"
+Added Component: Designator=X24(CONN1X3M)
+Add component (AddParameter): Name = "EMF_PN"; Value = "CONN_AMP-03"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Famille"; Value = "AMP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "I max (A)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer 1"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number 1"; Value = "825433-3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Montage"; Value = "Vertical"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Nb pins"; Value = "3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pas (mm)"; Value = "2.54"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Std\AMP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1x3 (M)"; VariantName = "[No Variations]"
+Added Component: Designator=X25(CONN1X3M)
+Add component (AddParameter): Name = "EMF_PN"; Value = "CONN_AMP-03"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Famille"; Value = "AMP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "I max (A)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer 1"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number 1"; Value = "825433-3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Montage"; Value = "Vertical"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Nb pins"; Value = "3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pas (mm)"; Value = "2.54"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Std\AMP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1x3 (M)"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=X5-1
+Added Pin To Net: NetName=GND Pin=X9-1
+Added Pin To Net: NetName=GND Pin=X10-1
+Added Pin To Net: NetName=GND Pin=X13-1
+Added Pin To Net: NetName=+5 Pin=X22-1
+Added Pin To Net: NetName=NetQ1_4 Pin=X22-3
+Added Pin To Net: NetName=+5 Pin=X23-1
+Added Pin To Net: NetName=NetQ3_4 Pin=X23-3
+Added Pin To Net: NetName=+5 Pin=X24-1
+Added Pin To Net: NetName=NetQ5_4 Pin=X24-3
+Added Pin To Net: NetName=+5 Pin=X25-1
+Added Pin To Net: NetName=NetQ7_4 Pin=X25-3
+Change Net Name : Old Net Name=NetQ1_4 New Net Name=+12Va
+Change Net Name : Old Net Name=NetQ3_4 New Net Name=+12Vb
+Change Net Name : Old Net Name=NetQ5_4 New Net Name=+12Vc
+Change Net Name : Old Net Name=NetQ7_4 New Net Name=+12Vd
+Added Pin To Net: NetName=NetX5_4 Pin=X5-4
+Added Pin To Net: NetName=NetX5_4 Pin=X22-2
+Added Net: Name=NetX5_4
+Added Pin To Net: NetName=NetX9_4 Pin=X9-4
+Added Pin To Net: NetName=NetX9_4 Pin=X23-2
+Added Net: Name=NetX9_4
+Added Pin To Net: NetName=NetX10_4 Pin=X10-4
+Added Pin To Net: NetName=NetX10_4 Pin=X24-2
+Added Net: Name=NetX10_4
+Added Pin To Net: NetName=NetX13_4 Pin=X13-4
+Added Pin To Net: NetName=NetX13_4 Pin=X25-2
+Added Net: Name=NetX13_4
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X22 1x3 (M)
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X23 1x3 (M)
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X24 1x3 (M)
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X25 1x3 (M)

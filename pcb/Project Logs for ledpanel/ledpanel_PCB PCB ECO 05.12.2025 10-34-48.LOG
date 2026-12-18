@@ -1,0 +1,344 @@
+Removed Pin From Net: NetName=NetQ2_1 Pin=R2-1
+Removed Pin From Net: NetName=GND Pin=R2-2
+Removed Pin From Net: NetName=NetQ4_1 Pin=R4-1
+Removed Pin From Net: NetName=GND Pin=R4-2
+Removed Pin From Net: NetName=NetQ6_1 Pin=R6-1
+Removed Pin From Net: NetName=GND Pin=R6-2
+Removed Pin From Net: NetName=NetQ8_1 Pin=R8-1
+Removed Pin From Net: NetName=GND Pin=R8-2
+Removed Pin From Net: NetName=NetQ17_1 Pin=R48-1
+Removed Pin From Net: NetName=GND Pin=R48-2
+Removed Pin From Net: NetName=NetQ17_3 Pin=R54-2
+Change Component Comment : Designator=R2 Old Comment=10K New Comment=1M
+Change Component Comment : Designator=R4 Old Comment=10K New Comment=1M
+Change Component Comment : Designator=R6 Old Comment=10K New Comment=1M
+Change Component Comment : Designator=R8 Old Comment=10K New Comment=1M
+Change Component Comment : Designator=R9 Old Comment=10K New Comment=220E
+Change Component Comment : Designator=R10 Old Comment=10K New Comment=220E
+Change Component Comment : Designator=R11 Old Comment=10K New Comment=220E
+Change Component Comment : Designator=R12 Old Comment=10K New Comment=220E
+Change Component Comment : Designator=R25 Old Comment=10K New Comment=220E
+Change Component Comment : Designator=R26 Old Comment=10K New Comment=220E
+Change Component Comment : Designator=R27 Old Comment=10K New Comment=220E
+Change Component Comment : Designator=R28 Old Comment=10K New Comment=220E
+Change Component Comment : Designator=R48 Old Comment=100k New Comment=1M
+Change Component Comment : Designator=R51 Old Comment=100K New Comment=470E
+Change Component Comment : Designator=R52 Old Comment=100K New Comment=470E
+Change Component Comment : Designator=R53 Old Comment=100K New Comment=470E
+Change Component Comment : Designator=R54 Old Comment=100K New Comment=470E
+Change Component Comment : Designator=R55 Old Comment=100K New Comment=470E
+Change Component Comment : Designator=R56 Old Comment=100K New Comment=470E
+Change Component Comment : Designator=R57 Old Comment=100K New Comment=470E
+Change Component Comment : Designator=R58 Old Comment=100K New Comment=470E
+Change Component Comment : Designator=R59 Old Comment=100K New Comment=470E
+Change Component Comment : Designator=R60 Old Comment=100K New Comment=470E
+Change Component Comment : Designator=R61 Old Comment=100K New Comment=470E
+Change Component Comment : Designator=R62 Old Comment=100K New Comment=470E
+Change Component Comment : Designator=R63 Old Comment=100K New Comment=470E
+Change Component Comment : Designator=R64 Old Comment=100K New Comment=470E
+Change component parameters: Designator = "R2" ("R2"); Footprint = "RSMD0805"; UniqueID = "\BVUSTRDQ" ("\BVUSTRDQ")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-50"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1M"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R4" ("R4"); Footprint = "RSMD0805"; UniqueID = "\XXKVRQKP" ("\XXKVRQKP")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-50"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1M"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R6" ("R6"); Footprint = "RSMD0805"; UniqueID = "\DWCBYJXC" ("\DWCBYJXC")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-50"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1M"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R8" ("R8"); Footprint = "RSMD0805"; UniqueID = "\SFYPLRQE" ("\SFYPLRQE")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-50"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1M"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R9" ("R9"); Footprint = "RSMD0805"; UniqueID = "\AJTENUET" ("\AJTENUET")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-06"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "220E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R10" ("R10"); Footprint = "RSMD0805"; UniqueID = "\FPVKWQEF" ("\FPVKWQEF")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-06"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "220E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R11" ("R11"); Footprint = "RSMD0805"; UniqueID = "\FIIVGMJH" ("\FIIVGMJH")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-06"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "220E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R12" ("R12"); Footprint = "RSMD0805"; UniqueID = "\OZDRBIAF" ("\OZDRBIAF")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-06"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "220E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R25" ("R25"); Footprint = "RSMD0805"; UniqueID = "\OHHDMCUK" ("\OHHDMCUK")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-06"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "220E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R26" ("R26"); Footprint = "RSMD0805"; UniqueID = "\JQLAYHUL" ("\JQLAYHUL")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-06"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "220E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R27" ("R27"); Footprint = "RSMD0805"; UniqueID = "\MRIBFCJL" ("\MRIBFCJL")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-06"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "220E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R28" ("R28"); Footprint = "RSMD0805"; UniqueID = "\MMXCIRLH" ("\MMXCIRLH")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-06"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "220E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R48" ("R48"); Footprint = "RSMD0805"; UniqueID = "\SWJSVTCZ" ("\SWJSVTCZ")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-50"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1M"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R51" ("R51"); Footprint = "RSMD0805"; UniqueID = "\XZLGYNOQ" ("\XZLGYNOQ")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R52" ("R52"); Footprint = "RSMD0805"; UniqueID = "\KZTOIEWN" ("\KZTOIEWN")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R53" ("R53"); Footprint = "RSMD0805"; UniqueID = "\ZNYNDPXQ" ("\ZNYNDPXQ")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R54" ("R54"); Footprint = "RSMD0805"; UniqueID = "\GLBCLRXX" ("\GLBCLRXX")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R55" ("R55"); Footprint = "RSMD0805"; UniqueID = "\VJWEZUKZ" ("\VJWEZUKZ")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R56" ("R56"); Footprint = "RSMD0805"; UniqueID = "\YMHZGLHM" ("\YMHZGLHM")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R57" ("R57"); Footprint = "RSMD0805"; UniqueID = "\BVQXFGTD" ("\BVQXFGTD")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R58" ("R58"); Footprint = "RSMD0805"; UniqueID = "\XHDFXAVJ" ("\XHDFXAVJ")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R59" ("R59"); Footprint = "RSMD0805"; UniqueID = "\JNRDQRUW" ("\JNRDQRUW")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R60" ("R60"); Footprint = "RSMD0805"; UniqueID = "\ZZNRJILH" ("\ZZNRJILH")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R61" ("R61"); Footprint = "RSMD0805"; UniqueID = "\KJZHAUSG" ("\KJZHAUSG")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R62" ("R62"); Footprint = "RSMD0805"; UniqueID = "\GRTZKOBB" ("\GRTZKOBB")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R63" ("R63"); Footprint = "RSMD0805"; UniqueID = "\TPXTCQQN" ("\TPXTCQQN")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470E"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R64" ("R64"); Footprint = "RSMD0805"; UniqueID = "\QRSNAQLV" ("\QRSNAQLV")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-10"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "470E"; VariantName = "[No Variations]"
+Added Component: Designator=Q18(SOT23-3)
+Added Component: Designator=Q19(SOT23-3)
+Added Component: Designator=R65(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-14"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R66(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-50"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1M"; VariantName = "[No Variations]"
+Added Component: Designator=R67(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-06"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "220E"; VariantName = "[No Variations]"
+Added Component: Designator=R68(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-14"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R69(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-50"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1M"; VariantName = "[No Variations]"
+Added Component: Designator=R70(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-06"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "220E"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=Q18-2
+Added Pin To Net: NetName=GND Pin=Q19-2
+Added Pin To Net: NetName=GND Pin=R2-1
+Added Pin To Net: NetName=NetQ2_1 Pin=R2-2
+Added Pin To Net: NetName=GND Pin=R4-1
+Added Pin To Net: NetName=NetQ4_1 Pin=R4-2
+Added Pin To Net: NetName=GND Pin=R6-1
+Added Pin To Net: NetName=NetQ6_1 Pin=R6-2
+Added Pin To Net: NetName=GND Pin=R8-1
+Added Pin To Net: NetName=NetQ8_1 Pin=R8-2
+Added Pin To Net: NetName=GND Pin=R48-1
+Added Pin To Net: NetName=NetQ17_1 Pin=R48-2
+Added Pin To Net: NetName=NetQ17_3 Pin=R54-1
+Added Pin To Net: NetName=GND Pin=R66-1
+Added Pin To Net: NetName=+5 Pin=R67-1
+Added Pin To Net: NetName=GND Pin=R69-1
+Added Pin To Net: NetName=+5 Pin=R70-1
+Change Net Name : Old Net Name=FAN PWM New Net Name=FAN_PWM_INT
+Added Pin To Net: NetName=NetQ18_1 Pin=Q18-1
+Added Pin To Net: NetName=NetQ18_1 Pin=R65-2
+Added Pin To Net: NetName=NetQ18_1 Pin=R66-2
+Added Net: Name=NetQ18_1
+Added Pin To Net: NetName=NetQ18_3 Pin=Q18-3
+Added Pin To Net: NetName=NetQ18_3 Pin=R67-2
+Added Pin To Net: NetName=NetQ18_3 Pin=R68-1
+Added Net: Name=NetQ18_3
+Added Pin To Net: NetName=NetQ19_1 Pin=Q19-1
+Added Pin To Net: NetName=NetQ19_1 Pin=R68-2
+Added Pin To Net: NetName=NetQ19_1 Pin=R69-2
+Added Net: Name=NetQ19_1
+Added Pin To Net: NetName=NetQ19_3 Pin=Q19-3
+Added Pin To Net: NetName=NetQ19_3 Pin=R56-1
+Added Pin To Net: NetName=NetQ19_3 Pin=R70-2
+Added Net: Name=NetQ19_3
+Added Pin To Net: NetName=NetR54_2 Pin=R54-2
+Added Pin To Net: NetName=NetR54_2 Pin=X26-2
+Added Pin To Net: NetName=NetR54_2 Pin=X26-3
+Added Net: Name=NetR54_2
+Added Pin To Net: NetName=NetR61_2 Pin=R61-2
+Added Pin To Net: NetName=NetR61_2 Pin=X5-3
+Added Net: Name=NetR61_2
+Added Pin To Net: NetName=NetR62_2 Pin=R62-2
+Added Pin To Net: NetName=NetR62_2 Pin=X9-3
+Added Net: Name=NetR62_2
+Added Pin To Net: NetName=NetR63_2 Pin=R63-2
+Added Pin To Net: NetName=NetR63_2 Pin=X10-3
+Added Net: Name=NetR63_2
+Added Pin To Net: NetName=NetR64_2 Pin=R64-2
+Added Pin To Net: NetName=NetR64_2 Pin=X13-3
+Added Net: Name=NetR64_2
+Added Pin To Net: NetName=NetR65_1 Pin=R65-1
+Added Pin To Net: NetName=NetR65_1 Pin=X27-2
+Added Net: Name=NetR65_1
+Added Pin To Net: NetName=WLED_DATA0 Pin=R61-1
+Added Pin To Net: NetName=WLED_DATA0 Pin=U2-20
+Added Net: Name=WLED_DATA0
+Added Pin To Net: NetName=WLED_DATA1 Pin=R62-1
+Added Pin To Net: NetName=WLED_DATA1 Pin=U2-18
+Added Net: Name=WLED_DATA1
+Added Pin To Net: NetName=WLED_DATA2 Pin=R63-1
+Added Pin To Net: NetName=WLED_DATA2 Pin=U2-17
+Added Net: Name=WLED_DATA2
+Added Pin To Net: NetName=WLED_DATA3 Pin=R64-1
+Added Pin To Net: NetName=WLED_DATA3 Pin=U2-16
+Added Net: Name=WLED_DATA3
+Added Member To Class: ClassName=ledpanel_SCH Member=Component Q18 MMBT2222A-7-F
+Added Member To Class: ClassName=ledpanel_SCH Member=Component Q19 MMBT2222A-7-F
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R65 1K
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R66 1M
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R67 220E
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R68 1K
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R69 1M
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R70 220E

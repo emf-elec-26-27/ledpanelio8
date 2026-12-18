@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=NetU1_J2_3 Pin=U2-16
+Change Component Description : Designator=X20 Old Description=Buchanan,Terminal Block Connector,PCB,8,2.54mm,Front,30-16 AWG,Green,10 A,150 V New Description=Buchanan,Terminal Block Connector,PCB,8,2.54mm,Front,30-16 AWG,Green,10 A,150 V | TE Connectivity 282834-8
+Added Pin To Net: NetName=NetU1_J2_3 Pin=U2-6
+Added Pin To Net: NetName=E1 Pin=U2-20
+Added Pin To Net: NetName=E1 Pin=X4-3
+Added Net: Name=E1
+Added Pin To Net: NetName=E2 Pin=U2-18
+Added Pin To Net: NetName=E2 Pin=X8-3
+Added Net: Name=E2
+Added Pin To Net: NetName=E3 Pin=U2-17
+Added Pin To Net: NetName=E3 Pin=X9-3
+Added Net: Name=E3
+Added Pin To Net: NetName=E4 Pin=U2-16
+Added Pin To Net: NetName=E4 Pin=X12-3
+Added Net: Name=E4
+Added Pin To Net: NetName=NetU2_15 Pin=U2-15
+Added Pin To Net: NetName=NetU2_15 Pin=X14-3
+Added Net: Name=NetU2_15

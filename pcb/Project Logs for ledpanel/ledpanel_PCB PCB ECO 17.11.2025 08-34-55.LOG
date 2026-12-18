@@ -1,0 +1,22 @@
+Removed Pin From Net: NetName=GND Pin=Q17-3
+Removed Pin From Net: NetName=GND Pin=R48-1
+Added Component: Designator=X26(CONN1X4M)
+Add component (AddParameter): Name = "EMF_PN"; Value = "CONN_AMP-05"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Famille"; Value = "AMP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "I max (A)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer 1"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number 1"; Value = "825433-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Montage"; Value = "Vertical"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Nb pins"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pas (mm)"; Value = "2.54"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Topologie"; Value = "1x4 (M)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Std\AMP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "825433-4"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=X26-1
+Added Pin To Net: NetName=GND Pin=X26-4
+Added Pin To Net: NetName=NetQ17_3 Pin=Q17-3
+Added Pin To Net: NetName=NetQ17_3 Pin=R48-1
+Added Pin To Net: NetName=NetQ17_3 Pin=X26-2
+Added Pin To Net: NetName=NetQ17_3 Pin=X26-3
+Added Net: Name=NetQ17_3
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X26 825433-4

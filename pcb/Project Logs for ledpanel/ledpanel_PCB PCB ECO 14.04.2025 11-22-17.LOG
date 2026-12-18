@@ -1,0 +1,81 @@
+Removed Pin From Net: NetName=NetQ1_1 Pin=Q1-1
+Removed Pin From Net: NetName=NetQ1_2 Pin=Q1-2
+Removed Pin From Net: NetName=NetQ1_2 Pin=Q1-3
+Removed Pin From Net: NetName=NetQ1_4 Pin=Q1-4
+Removed Pin From Net: NetName=NetQ1_2 Pin=Q1-5
+Removed Pin From Net: NetName=NetQ1_2 Pin=Q1-6
+Removed Pin From Net: NetName=NetQ1_2 Pin=Q1-7
+Removed Pin From Net: NetName=NetQ3_1 Pin=Q3-1
+Removed Pin From Net: NetName=NetQ3_2 Pin=Q3-2
+Removed Pin From Net: NetName=NetQ3_2 Pin=Q3-3
+Removed Pin From Net: NetName=NetQ3_4 Pin=Q3-4
+Removed Pin From Net: NetName=NetQ3_2 Pin=Q3-5
+Removed Pin From Net: NetName=NetQ3_2 Pin=Q3-6
+Removed Pin From Net: NetName=NetQ3_2 Pin=Q3-7
+Removed Pin From Net: NetName=NetQ5_1 Pin=Q5-1
+Removed Pin From Net: NetName=NetQ5_2 Pin=Q5-2
+Removed Pin From Net: NetName=NetQ5_2 Pin=Q5-3
+Removed Pin From Net: NetName=NetQ5_4 Pin=Q5-4
+Removed Pin From Net: NetName=NetQ5_2 Pin=Q5-5
+Removed Pin From Net: NetName=NetQ5_2 Pin=Q5-6
+Removed Pin From Net: NetName=NetQ5_2 Pin=Q5-7
+Removed Pin From Net: NetName=NetQ7_1 Pin=Q7-1
+Removed Pin From Net: NetName=NetQ7_2 Pin=Q7-2
+Removed Pin From Net: NetName=NetQ7_2 Pin=Q7-3
+Removed Pin From Net: NetName=NetQ7_4 Pin=Q7-4
+Removed Pin From Net: NetName=NetQ7_2 Pin=Q7-5
+Removed Pin From Net: NetName=NetQ7_2 Pin=Q7-6
+Removed Pin From Net: NetName=NetQ7_2 Pin=Q7-7
+Added Component: Designator=Q1(DPAK85P972X240-8N)
+Added Component: Designator=Q3(DPAK85P972X240-8N)
+Added Component: Designator=Q5(DPAK85P972X240-8N)
+Added Component: Designator=Q7(DPAK85P972X240-8N)
+Added Pin To Net: NetName=NetQ1_1 Pin=Q1-1
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-2
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-3
+Added Pin To Net: NetName=NetQ1_4 Pin=Q1-4
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-5
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-6
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-7
+Added Pin To Net: NetName=NetQ3_1 Pin=Q3-1
+Added Pin To Net: NetName=NetQ3_2 Pin=Q3-2
+Added Pin To Net: NetName=NetQ3_2 Pin=Q3-3
+Added Pin To Net: NetName=NetQ3_4 Pin=Q3-4
+Added Pin To Net: NetName=NetQ3_2 Pin=Q3-5
+Added Pin To Net: NetName=NetQ3_2 Pin=Q3-6
+Added Pin To Net: NetName=NetQ3_2 Pin=Q3-7
+Added Pin To Net: NetName=NetQ5_1 Pin=Q5-1
+Added Pin To Net: NetName=NetQ5_2 Pin=Q5-2
+Added Pin To Net: NetName=NetQ5_2 Pin=Q5-3
+Added Pin To Net: NetName=NetQ5_4 Pin=Q5-4
+Added Pin To Net: NetName=NetQ5_2 Pin=Q5-5
+Added Pin To Net: NetName=NetQ5_2 Pin=Q5-6
+Added Pin To Net: NetName=NetQ5_2 Pin=Q5-7
+Added Pin To Net: NetName=NetQ7_1 Pin=Q7-1
+Added Pin To Net: NetName=NetQ7_2 Pin=Q7-2
+Added Pin To Net: NetName=NetQ7_2 Pin=Q7-3
+Added Pin To Net: NetName=NetQ7_4 Pin=Q7-4
+Added Pin To Net: NetName=NetQ7_2 Pin=Q7-5
+Added Pin To Net: NetName=NetQ7_2 Pin=Q7-6
+Added Pin To Net: NetName=NetQ7_2 Pin=Q7-7
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X1 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X2 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X3 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X4 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X5 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X6 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X7 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X8 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X9 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X10 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X11 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X12 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X13 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X14 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X15 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X16 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X17 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X18 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X19 =Value
+Added Member To Class: ClassName=ledpanel_auto_SCH Member=Component X20 =Value
+Added Member To Class: ClassName=ledpanel_auto_SCH Member=Component X21 282834-8

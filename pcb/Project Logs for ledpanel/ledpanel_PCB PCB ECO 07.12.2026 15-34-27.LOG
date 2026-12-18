@@ -1,0 +1,33 @@
+Change Component Designator: OldDesignator=C2 NewDesignator=C4
+Added Component: Designator=C2(CSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "CER-HV-09"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number 1"; Value = "C0805C106K8RAC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolérance"; Value = "0.1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "CX7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volt"; Value = "10V"; VariantName = "[No Variations]"
+Added Component: Designator=C3(CSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "CX7R-25"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number 1"; Value = "GRM21BZ71A226ME15L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolérance"; Value = "0.1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "CX7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volt"; Value = "10V"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=5V0 Pin=C2-1
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=3V3_conv Pin=C3-1
+Added Pin To Net: NetName=GND Pin=C3-2
+Added Member To Class: ClassName=ledpanel_SCH Member=Component C3 22uF
+Added Member To Class: ClassName=ledpanel_SCH Member=Component C4 100nF
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R14 100K
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R23 1K
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R24 1K
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R25 1K8
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R26 1K8
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R28 1K
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R29 100K
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R30 1K
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R31 1K
+Added Member To Class: ClassName=ledpanel_SCH Member=Component U1 AMS1117-3.3
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X1 TB010-508-02BE
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X2 TB010-508-02BE

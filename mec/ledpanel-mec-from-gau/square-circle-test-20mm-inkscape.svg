@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="21.637547mm"
+   height="21.839777mm"
+   viewBox="0 0 21.637547 21.839777"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="square-circle-test-20mm-inkscape.svg"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="5.2333028"
+     inkscape:cx="68.981294"
+     inkscape:cy="71.369843"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <path
+     id="Shape2DView_nwe0003"
+     style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 0.70501859,0.80613382 H 20.705019 M 0.70501859,20.806134 V 0.80613382 M 20.705019,20.806134 H 0.70501859 M 20.705019,0.80613382 V 20.806134" />
+  <circle
+     cx="10.705018"
+     cy="-10.806133"
+     r="6"
+     stroke="#191919"
+     stroke-width="0.35 px"
+     style="fill:none;stroke:#ff0000;stroke-width:0.1;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     id="circle1"
+     transform="scale(1,-1)" />
+  <rect
+     style="fill:none;stroke:#323232;stroke-width:0.0969578;stroke-miterlimit:9.9;stroke-dasharray:none;stroke-opacity:1"
+     id="rect1"
+     width="21.540588"
+     height="21.742819"
+     x="0.048478901"
+     y="0.048478901" />
+</svg>

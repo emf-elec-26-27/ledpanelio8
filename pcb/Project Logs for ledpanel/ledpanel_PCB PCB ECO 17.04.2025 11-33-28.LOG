@@ -1,0 +1,3 @@
+Added Pin To Net: NetName=NetR42_1 Pin=U2-7
+Added Pin To Net: NetName=NetR42_1 Pin=U2-14
+Change Net Name : Old Net Name=NetR42_1 New Net Name=DRV

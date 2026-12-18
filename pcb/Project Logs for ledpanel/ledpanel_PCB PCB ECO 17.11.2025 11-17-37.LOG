@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=NetQ17_3 Pin=R48-1
+Removed Pin From Net: NetName=+5 Pin=R48-2
+Removed Pin From Net: NetName=NetQ17_1 Pin=R50-1
+Removed Pin From Net: NetName=GND Pin=R50-2
+Change component parameters: Designator = "R48" ("R48"); Footprint = "RSMD0805"; UniqueID = "\LGGHGWLK" ("\LGGHGWLK")
+Change component parameters (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-38"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100K"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetQ17_1 Pin=R48-1
+Added Pin To Net: NetName=GND Pin=R48-2
+Added Pin To Net: NetName=+5 Pin=R50-1
+Added Pin To Net: NetName=NetQ17_3 Pin=R50-2

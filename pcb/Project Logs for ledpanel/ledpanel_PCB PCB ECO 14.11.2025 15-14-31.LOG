@@ -1,0 +1,50 @@
+Removed Pin From Net: NetName=VCC Pin=R33-2
+Added Component: Designator=Q17(SOT23-3)
+Add component (AddParameter): Name = "EMF_PN"; Value = "BJT_NPN-04"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HFE min"; Value = "300"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ic (A)"; Value = "0,1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number 1"; Value = "MMBT5088"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.35W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Bipolar\ NPN"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "MMBT5088"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vce0"; Value = "30V"; VariantName = "[No Variations]"
+Added Component: Designator=R48(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-14"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R49(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-14"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R50(RSMD0805)
+Add component (AddParameter): Name = "EMF_PN"; Value = "RSMD0805-06"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "0.1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stab(ppm)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tol"; Value = "0.01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "RSMD-0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "220E"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=Q17-2
+Added Pin To Net: NetName=+3.3V Pin=R33-2
+Added Pin To Net: NetName=DRV OUT Pin=R49-1
+Added Pin To Net: NetName=GND Pin=R50-2
+Added Pin To Net: NetName=DRV OUT Pin=U2-13
+Added Pin To Net: NetName=+5V Pin=R48-2
+Added Net: Name=+5V
+Added Pin To Net: NetName=NetQ17_1 Pin=Q17-1
+Added Pin To Net: NetName=NetQ17_1 Pin=R49-2
+Added Pin To Net: NetName=NetQ17_1 Pin=R50-1
+Added Net: Name=NetQ17_1
+Added Pin To Net: NetName=NetQ17_3 Pin=Q17-3
+Added Pin To Net: NetName=NetQ17_3 Pin=R48-1
+Added Net: Name=NetQ17_3
+Added Member To Class: ClassName=ledpanel_SCH Member=Component Q17 MMBT2222A-7-F
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R48 1K
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R49 920
+Added Member To Class: ClassName=ledpanel_SCH Member=Component R50 200
+Added Rule: Name=Schematic Supply Nets_6

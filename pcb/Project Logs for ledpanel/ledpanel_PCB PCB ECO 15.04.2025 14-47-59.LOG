@@ -1,0 +1,42 @@
+Removed Pin From Net: NetName=GND AUTO Pin=C3-2
+Removed Pin From Net: NetName=GND AUTO Pin=Q9-2
+Removed Pin From Net: NetName=GND AUTO Pin=Q10-2
+Removed Pin From Net: NetName=GND AUTO Pin=Q11-2
+Removed Pin From Net: NetName=GND AUTO Pin=Q12-2
+Removed Pin From Net: NetName=GND AUTO Pin=Q13-2
+Removed Pin From Net: NetName=GND AUTO Pin=Q14-2
+Removed Pin From Net: NetName=GND AUTO Pin=Q15-2
+Removed Pin From Net: NetName=GND AUTO Pin=Q16-2
+Removed Pin From Net: NetName=GND AUTO Pin=R13-2
+Removed Pin From Net: NetName=GND AUTO Pin=R14-2
+Removed Pin From Net: NetName=GND AUTO Pin=R15-2
+Removed Pin From Net: NetName=GND AUTO Pin=R16-2
+Removed Pin From Net: NetName=GND AUTO Pin=R29-2
+Removed Pin From Net: NetName=GND AUTO Pin=R30-2
+Removed Pin From Net: NetName=GND AUTO Pin=R31-2
+Removed Pin From Net: NetName=GND AUTO Pin=R32-2
+Removed Pin From Net: NetName=GND AUTO Pin=U3-1
+Removed Pin From Net: NetName=GND AUTO Pin=U3-2
+Removed Pin From Net: NetName=GND AUTO Pin=U3-3
+Removed Pin From Net: NetName=GND AUTO Pin=U3-8
+Added Pin To Net: NetName=GND Pin=Q9-2
+Added Pin To Net: NetName=GND Pin=Q10-2
+Added Pin To Net: NetName=GND Pin=Q11-2
+Added Pin To Net: NetName=GND Pin=Q12-2
+Added Pin To Net: NetName=GND Pin=Q13-2
+Added Pin To Net: NetName=GND Pin=Q14-2
+Added Pin To Net: NetName=GND Pin=Q15-2
+Added Pin To Net: NetName=GND Pin=Q16-2
+Added Pin To Net: NetName=GND Pin=R13-2
+Added Pin To Net: NetName=GND Pin=R14-2
+Added Pin To Net: NetName=GND Pin=R15-2
+Added Pin To Net: NetName=GND Pin=R16-2
+Added Pin To Net: NetName=GND Pin=R29-2
+Added Pin To Net: NetName=GND Pin=R30-2
+Added Pin To Net: NetName=GND Pin=R31-2
+Added Pin To Net: NetName=GND Pin=R32-2
+Added Pin To Net: NetName=GND Pin=U3-1
+Added Pin To Net: NetName=GND Pin=U3-2
+Added Pin To Net: NetName=GND Pin=U3-3
+Added Pin To Net: NetName=GND Pin=U3-8
+Added Member To Class: ClassName=ledpanel_auto_SCH Member=Component C3 100nF

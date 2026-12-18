@@ -1,0 +1,17 @@
+Change Physical Footprint: Designator=D1 Old Footprint=TO-263AB_1 New Footprint=TO-263AB_1
+Change Physical Footprint: Designator=Q1 Old Footprint=SOT23-3 New Footprint=SOT23-3
+Change Physical Footprint: Designator=Q2 Old Footprint=SOT23-3 New Footprint=SOT23-3
+Change Physical Footprint: Designator=Q3 Old Footprint=SOT23-3 New Footprint=SOT23-3
+Change Physical Footprint: Designator=Q4 Old Footprint=SOT23-3 New Footprint=SOT23-3
+Change Physical Footprint: Designator=Q5 Old Footprint=SOT23-3 New Footprint=SOT23-3
+Change Physical Footprint: Designator=Q6 Old Footprint=SOT23-3 New Footprint=SOT23-3
+Change Physical Footprint: Designator=Q7 Old Footprint=SOT23-3 New Footprint=SOT23-3
+Change Physical Footprint: Designator=Q8 Old Footprint=SOT23-3 New Footprint=SOT23-3
+Change Physical Footprint: Designator=T1 Old Footprint=CONV_TSR_1-2450E New Footprint=CONV_TSR_1-2450E
+Change Physical Footprint: Designator=U2 Old Footprint=SOIC127P1030X265-16N New Footprint=SOIC127P1030X265-16N
+Change Physical Footprint: Designator=U3 Old Footprint=SOP-16 New Footprint=SOP-16
+Change Physical Footprint: Designator=U4 Old Footprint=SOP-16 New Footprint=SOP-16
+Change Physical Footprint: Designator=U5 Old Footprint=MODULE_ESP32-DEVKITC-32E New Footprint=MODULE_ESP32-DEVKITC-32E
+Change Physical Footprint: Designator=X1 Old Footprint=2POLES New Footprint=2POLES
+Change Physical Footprint: Designator=X2 Old Footprint=2POLES New Footprint=2POLES
+Change Physical Footprint: Designator=X3 Old Footprint=8POLES New Footprint=8POLES

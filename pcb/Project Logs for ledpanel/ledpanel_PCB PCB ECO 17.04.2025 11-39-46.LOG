@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=DRV Pin=U1-J2_10
+Removed Pin From Net: NetName=DRV Pin=U2-7
+Change Net Name : Old Net Name=DRV New Net Name=DRV OUT
+Added Pin To Net: NetName=DRV Pin=U1-J2_10
+Added Pin To Net: NetName=DRV Pin=U2-7
+Added Net: Name=DRV

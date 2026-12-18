@@ -1,0 +1,78 @@
+Added Component: Designator=X1(2POLES)
+Added Component: Designator=X2(2POLES)
+Added Component: Designator=X3(2POLES)
+Added Component: Designator=X4(4POLES)
+Added Component: Designator=X5(2POLES)
+Added Component: Designator=X6(2POLES)
+Added Component: Designator=X7(2POLES)
+Added Component: Designator=X8(4POLES)
+Added Component: Designator=X9(4POLES)
+Added Component: Designator=X10(2POLES)
+Added Component: Designator=X11(2POLES)
+Added Component: Designator=X12(4POLES)
+Added Component: Designator=X13(2POLES)
+Added Component: Designator=X14(4POLES)
+Added Component: Designator=X15(2POLES)
+Added Component: Designator=X16(2POLES)
+Added Component: Designator=X17(2POLES)
+Added Component: Designator=X18(2POLES)
+Added Component: Designator=X19(2POLES)
+Added Pin To Net: NetName=NetQ1_4 Pin=X1-1
+Added Pin To Net: NetName=GND Pin=X1-2
+Added Pin To Net: NetName=GND Pin=X2-1
+Added Pin To Net: NetName=NetQ1_2 Pin=X2-2
+Added Pin To Net: NetName=GND Pin=X3-1
+Added Pin To Net: NetName=NetQ1_2 Pin=X3-2
+Added Pin To Net: NetName=NetU2_6 Pin=X4-3
+Added Pin To Net: NetName=NetSB1_2 Pin=X4-4
+Added Pin To Net: NetName=NetQ3_4 Pin=X5-1
+Added Pin To Net: NetName=GND Pin=X5-2
+Added Pin To Net: NetName=GND Pin=X6-1
+Added Pin To Net: NetName=NetQ3_2 Pin=X6-2
+Added Pin To Net: NetName=GND Pin=X7-1
+Added Pin To Net: NetName=NetQ3_2 Pin=X7-2
+Added Pin To Net: NetName=NetU2_7 Pin=X8-3
+Added Pin To Net: NetName=NetSB2_2 Pin=X8-4
+Added Pin To Net: NetName=NetU2_8 Pin=X9-3
+Added Pin To Net: NetName=NetSB3_2 Pin=X9-4
+Added Pin To Net: NetName=NetQ5_4 Pin=X10-1
+Added Pin To Net: NetName=GND Pin=X10-2
+Added Pin To Net: NetName=GND Pin=X11-1
+Added Pin To Net: NetName=NetQ5_2 Pin=X11-2
+Added Pin To Net: NetName=NetU2_9 Pin=X12-3
+Added Pin To Net: NetName=NetSB4_2 Pin=X12-4
+Added Pin To Net: NetName=GND Pin=X13-1
+Added Pin To Net: NetName=NetQ5_2 Pin=X13-2
+Added Pin To Net: NetName=GND Pin=X14-1
+Added Pin To Net: NetName=GND Pin=X14-2
+Added Pin To Net: NetName=NetU2_12 Pin=X14-3
+Added Pin To Net: NetName=+5 Pin=X14-4
+Added Pin To Net: NetName=NetD1_1 Pin=X15-1
+Added Pin To Net: NetName=GND Pin=X15-2
+Added Pin To Net: NetName=NetQ7_4 Pin=X16-1
+Added Pin To Net: NetName=GND Pin=X16-2
+Added Pin To Net: NetName=GND Pin=X17-1
+Added Pin To Net: NetName=NetQ7_2 Pin=X17-2
+Added Pin To Net: NetName=GND Pin=X18-1
+Added Pin To Net: NetName=NetQ7_2 Pin=X18-2
+Added Pin To Net: NetName=GND AUTO Pin=X19-1
+Added Pin To Net: NetName=NetR17_2 Pin=X19-2
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X1 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X2 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X3 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X4 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X5 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X6 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X7 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X8 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X9 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X10 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X11 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X12 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X13 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X14 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X15 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X16 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X17 =Value
+Added Member To Class: ClassName=ledpanel_SCH Member=Component X18 =Value
+Added Member To Class: ClassName=ledpanel_auto_SCH Member=Component X19 =Value

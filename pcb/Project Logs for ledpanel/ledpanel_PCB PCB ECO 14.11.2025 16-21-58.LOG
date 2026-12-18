@@ -1,0 +1,36 @@
+Added Component: Designator=Q1(TO-263-7)
+Added Component: Designator=Q3(TO-263-7)
+Added Component: Designator=Q5(TO-263-7)
+Added Component: Designator=Q7(TO-263-7)
+Added Pin To Net: NetName=NetQ1_1 Pin=Q1-1
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-2
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-3
+Added Pin To Net: NetName=NetQ1_4 Pin=Q1-4
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-5
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-6
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-7
+Added Pin To Net: NetName=NetQ3_1 Pin=Q3-1
+Added Pin To Net: NetName=NetQ3_2 Pin=Q3-2
+Added Pin To Net: NetName=NetQ3_2 Pin=Q3-3
+Added Pin To Net: NetName=NetQ3_4 Pin=Q3-4
+Added Pin To Net: NetName=NetQ3_2 Pin=Q3-5
+Added Pin To Net: NetName=NetQ3_2 Pin=Q3-6
+Added Pin To Net: NetName=NetQ3_2 Pin=Q3-7
+Added Pin To Net: NetName=NetQ5_1 Pin=Q5-1
+Added Pin To Net: NetName=NetQ5_2 Pin=Q5-2
+Added Pin To Net: NetName=NetQ5_2 Pin=Q5-3
+Added Pin To Net: NetName=NetQ5_4 Pin=Q5-4
+Added Pin To Net: NetName=NetQ5_2 Pin=Q5-5
+Added Pin To Net: NetName=NetQ5_2 Pin=Q5-6
+Added Pin To Net: NetName=NetQ5_2 Pin=Q5-7
+Added Pin To Net: NetName=NetQ7_1 Pin=Q7-1
+Added Pin To Net: NetName=NetQ7_2 Pin=Q7-2
+Added Pin To Net: NetName=NetQ7_2 Pin=Q7-3
+Added Pin To Net: NetName=NetQ7_4 Pin=Q7-4
+Added Pin To Net: NetName=NetQ7_2 Pin=Q7-5
+Added Pin To Net: NetName=NetQ7_2 Pin=Q7-6
+Added Pin To Net: NetName=NetQ7_2 Pin=Q7-7
+Added Member To Class: ClassName=ledpanel_SCH Member=Component Q1 IPB180P04P4L02ATMA2
+Added Member To Class: ClassName=ledpanel_SCH Member=Component Q3 IPB180P04P4L02ATMA2
+Added Member To Class: ClassName=ledpanel_SCH Member=Component Q5 IPB180P04P4L02ATMA2
+Added Member To Class: ClassName=ledpanel_SCH Member=Component Q7 IPB180P04P4L02ATMA2

@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=DRV OUT Pin=R49-1
+Removed Pin From Net: NetName=DRV OUT Pin=U2-13
+Removed Pin From Net: NetName=DRV OUT Pin=X27-3
+Added Pin To Net: NetName=GND Pin=X5-2
+Added Pin To Net: NetName=GND Pin=X9-2
+Added Pin To Net: NetName=GND Pin=X10-2
+Added Pin To Net: NetName=GND Pin=X13-2
+Added Pin To Net: NetName=NetR49_1 Pin=R49-1
+Added Pin To Net: NetName=NetR49_1 Pin=U2-13
+Added Pin To Net: NetName=NetR49_1 Pin=X27-3
+Added Net: Name=NetR49_1

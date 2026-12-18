@@ -1,0 +1,14 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [ledpanelio8.PrjPcb]
+   Generated File[ledpanelio8_PCB-Plated.TXT]
+   Generated File[ledpanelio8_PCB-NonPlated.TXT]
+   Generated File[ledpanelio8_PCB.DRL]
+   Generated File[ledpanelio8_PCB.LDP]
+   Generated File[ledpanelio8_PCB.DRR]
+
+
+Files Generated   : 5
+Documents Printed : 0
+
+Finished Output Generation At 09:38:28 On 15.12.2026
